@@ -34,7 +34,9 @@ the 160 character gate, written byte-identical on every run.
 A year of small insults is repaid in a single ride, on the only
 day the tenant cannot afford to wait. The elevator never has to
 say it is angry; the movers' hourly bill says it for every minute
-the doors stay shut between floors.
+the doors stay shut between floors. Because the meter runs while
+nothing moves, the elevator's revenge needs no further effort —
+staying stopped is itself the whole punishment.
 
 ---
 

@@ -26,6 +26,12 @@ elevator keeps the grudge, and the scene retells itself in one read.
 The timing is the audit trail: a year of small insults, repaid in
 one stalled ride on the single day delay is priced by the hour.
 The elevator never has to say it is angry; the invoice says it.
+
+That hourly rate is the revenge meter precisely because it runs
+without the elevator doing anything further: the longer the car
+sits, the larger the tenant's bill grows, so inaction itself
+becomes the punishment and the elevator only has to watch the
+total climb.
 """
 
 import hashlib
@@ -45,7 +51,12 @@ DEFAULT_OUTPUT_DIR = "/output"
 
 
 def check_entry() -> None:
-    """Fail loudly if a future edit breaks the frozen entry's gate."""
+    """Fail loudly if a future edit breaks the frozen entry's gate.
+
+    Length, single-line shape, and the SHA-256 pin are all checked
+    here so any drift from the judged wording stops the run before
+    entry.txt is written, rather than silently shipping a variant.
+    """
     if not 1 <= len(ENTRY) <= MAX_ENTRY_CHARS:
         raise ValueError(f"entry length {len(ENTRY)} outside gate limits")
     if "\n" in ENTRY or ENTRY != ENTRY.strip():
